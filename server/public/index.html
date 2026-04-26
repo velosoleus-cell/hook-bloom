@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Hook & Bloom 💖</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <h1 class="logo">Hook & Bloom 💖</h1>
+
+  <div class="container">
+    <div class="card">
+
+      <h2 id="title">Login</h2>
+
+      <input type="text" id="name" placeholder="Full Name" class="input hidden">
+
+      <input type="email" id="email" placeholder="Email" class="input">
+      <input type="password" id="password" placeholder="Password" class="input">
+
+      <button class="btn" onclick="handleAuth()">Submit</button>
+
+      <p class="switch" onclick="toggleForm()">
+        Switch Login / Signup
+      </p>
+
+      <p id="msg"></p>
+
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
